@@ -1,7 +1,8 @@
 # Deep Learning Food Classification
 
+![](https://raw.githubusercontent.com/aidandig/Deep-Learning-Food-Classification-DX703-Final-Project/refs/heads/main/imgs/food-101.jpg)
 
-
+*Image Source: Bossard et. al., ["Food-101 - Mining Discriminative Components with Random Forests"](https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/) (ECCV 2014)*
 
 ## Project Summary:
 This project develops a deep learning image classifier for the Food-101 dataset (101 food classes and 101,000 total images) to serve as an image recognition engine for a photo-based recipe search application. The data was cleaned with ImageLab and an EfficientNetB2 + DBSCAN outlier workflow to uncover non-food, ambiguous, and mislabeled images, leaving 100,478 images in a stratified 80/10/10 train/validation/test splits. This project compares three approaches during validation and fine-tuning: shallow two-block CNN, deeper four-block CNN, and a pre-trained Vision Transformer (fit-base-patch16-224) with its last two encoder blocks unfrozen and a custom classification head. The Vision Transformer was both the most accurate and fastest to train, so it was selected as the final model. Retrained on the combined training and validation data, it reached 82.10% test accuracy and an 82.16% macro F1-score on the held-out test set. Error analysis showed that most of its mistakes came from visually similar classes (e.g., filet mignon vs. steak).
