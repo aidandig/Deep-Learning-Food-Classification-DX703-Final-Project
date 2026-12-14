@@ -1,0 +1,23 @@
+model_title,data_mode,batch_size,best_epoch,val_accuracy_pct,val_macro_f1_pct,execution_time
+"ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 16 Batch Size, Cosine Decay (1e-4), Kernel Reg. (Data Mode: Full)",full,16,5,82.07,82.06,07:05:27
+"ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 16 Batch Size, Cosine Decay (1.5e-4), Kernel Reg., Adapted Head (Data Mode: Full)",full,16,3,81.49,81.5,06:53:44
+"ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 16 Batch Size, Cosine Decay (1.5e-4), Kernel Reg., Adapted Head, Img Aug. first (Data Mode: Full)",full,16,2,80.34,80.29,05:29:56
+ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 16 Batch Size & Cosine Decay (Data Mode: Full),full,16,5,77.68,77.74,06:59:06
+ViT Base Patch 16 (Frozen Backbone) w 48 Batch Size & Cosine Decay (Data Mode: Full),full,48,8,77.47,77.41,10:42:35
+ViT Base Patch 16 (Last Encoder Block Unfrozen) w 16 Batch Size & Cosine Decay (Data Mode: Full),full,16,4,76.71,76.77,06:55:54
+ViT Base Patch 16 (Last 4 Encoder Blocks Unfrozen) w 16 Batch Size & Cosine Decay (Data Mode: Full),full,16,5,75.79,76.08,07:03:53
+ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 32 Batch Size & Cosine Decay (Data Mode: Debug),debug,32,5,75.73,75.29,00:41:07
+ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 16 Batch Size & Cosine Decay (Data Mode: Debug),debug,16,5,75.63,75.37,00:42:16
+ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 48 Batch Size & Cosine Decay (Data Mode: Debug),debug,48,5,75.21,74.68,00:41:52
+Four Block CNN w 48 Batch Size & Cosine Decay (Data Mode: Full),full,48,35,65.57,65.68,15:21:11
+Four Block CNN (Data Mode: Full),full,32,44,56.03,55.91,19:03:49
+Four Block CNN w 48 Batch Size & Cosine Decay w/o Data Aug. (Data Mode: Full),full,48,17,52.61,53.17,08:13:01
+Four Block CNN w Batch Size 48 (Data Mode: Full),full,48,19,44.63,44.3,09:13:39
+Four Block CNN w 48 Batch Size & Cosine Decay (Data Mode: Experiment),experiment,48,23,33.33,32.18,02:18:06
+Four Block CNN (Data Mode: Experiment),experiment,32,15,21.17,19.3,01:22:01
+Four Block CNN w Increased Dropout (Data Mode: Experiment),experiment,32,15,18.79,15.98,01:21:59
+ViT Base Patch 16 (Frozen Backbone) w 48 Batch Size & Cosine Decay (Data Mode: Smoke),smoke,48,2,16.83,13.65,00:01:34
+Four Block CNN w 48 Batch Size (Data Mode: Experiment),experiment,48,10,16.16,13.97,01:21:54
+Four Block CNN (Data Mode: Debug),debug,32,3,4.69,2.81,00:11:01
+Compact CNN Baseline (Data Mode: Full),full,32,5,4.54,2.57,02:11:49
+Four Block CNN (Data Mode: Smoke),smoke,32,1,0.99,0.02,00:00:28

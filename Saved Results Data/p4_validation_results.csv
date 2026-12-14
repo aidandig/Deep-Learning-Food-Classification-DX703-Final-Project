@@ -1,0 +1,4 @@
+model_title,data_mode,batch_size,best_epoch,val_accuracy_pct,val_macro_f1_pct,execution_time,model_group
+"ViT Base Patch 16 (Last 2 Encoder Blocks Unfrozen) w 16 Batch Size, Cosine Decay (1.5e-4), Kernel Reg., Adapted Head (Data Mode: Full)",full,16,3,81.49,81.5,06:53:44,best pretrained model
+Four Block CNN w 48 Batch Size & Cosine Decay (Data Mode: Full),full,48,35,65.57,65.68,15:21:11,best custom model
+Compact CNN Baseline (Data Mode: Full),full,32,50,13.47,11.07,11:08:39,milestone baseline
